@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .hero {
+    background: #0078d7;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0;
+  }
+  
+  .hero h1 span {
+    color: #ffcc00;
+  }
+  
+  .cta-buttons .btn {
+    display: inline-block;
+    margin: 0.5rem;
+    padding: 0.7rem 1.5rem;
+    background: #ffcc00;
+    color: #0078d7;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  
+  .about, .skills, .projects, .contact {
+    padding: 2rem 0;
+  }
+  
+  .skills-grid {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .skills-grid div {
+    flex: 1;
+  }
+  
+  .projects .project {
+    margin-bottom: 1.5rem;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: #fff;
+  }
